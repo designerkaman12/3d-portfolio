@@ -15,58 +15,47 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Co-Founder</h4>
-                <h5>CallHQ.ai</h5>
+                <h4>Sr. Graphic Designer & Video Editor</h4>
+                <h5>ManMachineWorks</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Building CallHQ.ai, a voice AI platform for
-              automating customer calls, support, and conversions.
+              Leading creative design and visual storytelling for 6+ brands
+              under the ManMachine Group. Designing Instagram/Facebook posts,
+              reels, motion graphics, YouTube thumbnails, banners, and animated
+              story videos. Producing cinematic video edits for promotional
+              reels, events, exhibitions, and product showcases.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Adobe</h4>
-                <h5>6+ years · Noida</h5>
+                <h4>Graphic Designer & Video Editor</h4>
+                <h5>WhiteBunnie</h5>
               </div>
-              <h3>2017–24</h3>
+              <h3>2022–24</h3>
             </div>
             <p>
-              Senior Lead Software Engineer (Feb 2024 – May 2024). Lead Software
-              Engineer (Feb 2021 – Feb 2024). Software Engineer II (Dec 2017 –
-              Feb 2021): internationalization, globalization, and localization for
-              Adobe Technical Communication Suite; functional and linguistic testing
-              strategy; in-house tooling; collaboration with product and engineering
-              for high-quality localized releases.
+              Designed digital creatives including banners, product visuals,
+              infographics, and promotional carousels for web and social media.
+              Produced short-form videos, reels, and product explainers
+              optimized for Instagram, YouTube, and LinkedIn.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Consultant</h4>
-                <h5>Genpact Headstrong </h5>
+                <h4>Graphic Designer</h4>
+                <h5>Continuum Content Solutions</h5>
               </div>
-              <h3>2016–17</h3>
+              <h3>2020–22</h3>
             </div>
             <p>
-              Sep 2016 – Nov 2017. Developed and maintained WCF services consumed
-              by the UI; deployment support across environments; NUnit tests and
-              coverage; bug fixes from QA and users; database work.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Sf Engineer</h4>
-                <h5>Infogain</h5>
-              </div>
-              <h3>2013-16</h3>
-            </div>
-            <p>
-              Software engineering across enterprise projects, contributing to
-              design, development, and delivery of business applications.
+              Edited and retouched magazine pages, editorial images, and
+              publication content. Developed custom Photoshop actions to
+              streamline production workflow. Delivered consistent output in a
+              high-volume, deadline-driven environment.
             </p>
           </div>
         </div>

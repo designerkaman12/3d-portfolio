@@ -87,20 +87,21 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>AI & AUTOMATION</h3>
-              <h4>Workflow Intelligence for Organizations</h4>
+              <h3>GRAPHIC DESIGN</h3>
+              <h4>Brand Identity & Visual Design</h4>
               <p>
-                AI specialist helping organizations automate workflows—internal ops
-                and customer-facing—so teams ship faster with less manual work.
+                Creating impactful visual identities—logos, branding kits,
+                social media content, print materials, and marketing
+                collaterals that elevate brands and drive engagement.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">LLMs &amp; agents</div>
-                <div className="what-tags">Workflow design</div>
-                <div className="what-tags">RAG &amp; retrieval</div>
-                <div className="what-tags">Evals &amp; guardrails</div>
-                <div className="what-tags">Integrations</div>
-                <div className="what-tags">Product strategy</div>
+                <div className="what-tags">Photoshop</div>
+                <div className="what-tags">Illustrator</div>
+                <div className="what-tags">Figma</div>
+                <div className="what-tags">CorelDRAW</div>
+                <div className="what-tags">Canva</div>
+                <div className="what-tags">Print Design</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -124,21 +125,21 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BUILD &amp; SCALE</h3>
-              <h4>Shipping AI in Production</h4>
+              <h3>VIDEO & AI</h3>
+              <h4>Cinematic Editing & AI-Powered Design</h4>
               <p>
-                I build the systems behind it: APIs, data, voice/real-time, and
-                full-stack products—production-ready, not slide decks.
+                Producing cinematic video edits, motion graphics, reels, and
+                promotional content. Leveraging AI tools for next-gen creative
+                output and efficiency.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Python</div>
-                <div className="what-tags">REST &amp; real-time APIs</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">React</div>
-                <div className="what-tags">Cloud &amp; infra</div>
+                <div className="what-tags">Premiere Pro</div>
+                <div className="what-tags">After Effects</div>
+                <div className="what-tags">CapCut</div>
+                <div className="what-tags">Midjourney</div>
+                <div className="what-tags">Leonardo AI</div>
+                <div className="what-tags">RunwayML</div>
               </div>
               <div className="what-arrow"></div>
             </div>

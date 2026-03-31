@@ -1,9 +1,9 @@
 import {
-  FaGithub,
   FaInstagram,
   FaLinkedinIn,
-  FaYoutube,
+  FaWhatsapp,
 } from "react-icons/fa6";
+import { FaTwitter } from "react-icons/fa";
 import "./styles/SocialIcons.css";
 import { TbNotes } from "react-icons/tb";
 import { useEffect } from "react";
@@ -61,16 +61,16 @@ const SocialIcons = () => {
       <div className="social-icons" data-cursor="icons" id="social">
         <span>
           <a
-            href="https://github.com/akashrmalhotra"
+            href="https://instagram.com/designerkaman"
             target="_blank"
             rel="noreferrer"
           >
-            <FaGithub />
+            <FaInstagram />
           </a>
         </span>
         <span>
           <a
-            href="https://www.linkedin.com/in/akashrmalhotra/"
+            href="https://www.linkedin.com/in/aman-kumar-467207368/"
             target="_blank"
             rel="noreferrer"
           >
@@ -79,26 +79,26 @@ const SocialIcons = () => {
         </span>
         <span>
           <a
-            href="https://www.youtube.com/@Leftbraincoder"
+            href="https://twitter.com/designerkaman"
             target="_blank"
             rel="noreferrer"
           >
-            <FaYoutube />
+            <FaTwitter />
           </a>
         </span>
         <span>
           <a
-            href="https://www.instagram.com/leftbraincoder/"
+            href="https://wa.me/917065972510"
             target="_blank"
             rel="noreferrer"
           >
-            <FaInstagram />
+            <FaWhatsapp />
           </a>
         </span>
       </div>
       <a
         className="resume-button"
-        href="/Akash_Malhotra.pdf"
+        href="/uploads/resume.pdf"
         target="_blank"
         rel="noreferrer"
       >

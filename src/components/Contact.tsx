@@ -11,36 +11,48 @@ const Contact = () => {
             <h4>Connect</h4>
             <p>
               <a
-                href="https://www.linkedin.com/in/akashrmalhotra/"
+                href="https://www.linkedin.com/in/aman-kumar-467207368/"
                 target="_blank"
                 rel="noreferrer"
                 data-cursor="disable"
               >
-                LinkedIn — akashrmalhotra
+                LinkedIn — Aman Kumar
               </a>
             </p>
-            <h4>Education</h4>
+            <h4>Email</h4>
             <p>
-              PGPWE (MBA), Indian Institute of Management, Lucknow — 2021–2023
+              <a
+                href="mailto:amankumarsunpath@gmail.com"
+                data-cursor="disable"
+              >
+                amankumarsunpath@gmail.com
+              </a>
             </p>
+            <h4>WhatsApp</h4>
             <p>
-              B.Tech Computer Science, Manav Rachna Educational Institutions —
-              2009–2013
+              <a
+                href="https://wa.me/917065972510"
+                target="_blank"
+                rel="noreferrer"
+                data-cursor="disable"
+              >
+                +91 7065972510
+              </a>
             </p>
           </div>
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://github.com/akashrmalhotra"
+              href="https://instagram.com/designerkaman"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              GitHub <MdArrowOutward />
+              Instagram <MdArrowOutward />
             </a>
             <a
-              href="https://www.linkedin.com/in/akashrmalhotra/"
+              href="https://www.linkedin.com/in/aman-kumar-467207368/"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -49,27 +61,27 @@ const Contact = () => {
               LinkedIn <MdArrowOutward />
             </a>
             <a
-              href="https://www.youtube.com/@Leftbraincoder"
+              href="https://twitter.com/designerkaman"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              YouTube <MdArrowOutward />
+              Twitter <MdArrowOutward />
             </a>
             <a
-              href="https://www.instagram.com/leftbraincoder/"
+              href="https://wa.me/917065972510"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
-              Instagram <MdArrowOutward />
+              WhatsApp <MdArrowOutward />
             </a>
           </div>
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Akash Malhotra</span>
+              Designed and Crafted <br /> by <span>Aman Kumar</span>
             </h2>
             <h5>
               <MdCopyright /> 2026
